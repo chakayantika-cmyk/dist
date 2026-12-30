@@ -155,13 +155,4 @@ Review PowerShell installation scripts before executing them. Avoid piping a rem
 
 Issues, bug reports, and improvement suggestions are welcome through the repository's GitHub Issues page.
 
-Before submitting a change:
 
-- Build the project using the documented toolchain.
-- Test the relevant CLI commands.
-- Update the README if behavior, options, or installation steps change.
-- Do not commit build outputs, local configuration, or machine-specific dependency paths unless they are intentionally part of the release.
-
-## License
-
-Add the project's actual license here. If the repository does not yet contain a license file, specify and add a license before inviting redistribution or contributions.
